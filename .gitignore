@@ -1,0 +1,17 @@
+# downloaded / generated media — never commit third-party footage
+downloads/
+videos/
+frames/
+cuts/
+*.mp4
+*.mov
+*.webm
+*.mkv
+*.wav
+*.info.json
+.board-cache/
+board.html
+sheet-*.jpg
+spectrogram.png
+__pycache__/
+.DS_Store
