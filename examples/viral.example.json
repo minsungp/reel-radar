@@ -1,0 +1,38 @@
+[
+  {
+    "id": "ex01",
+    "group": "Dark UI + big numbers",
+    "url": "https://example.com/PLACEHOLDER-1",
+    "account": "@placeholder_one",
+    "views": 1200000,
+    "likes": 30000,
+    "comments": 6000,
+    "followers": 25000,
+    "first_line": "PLACEHOLDER hook line, replace me.",
+    "visual_style": "PLACEHOLDER: near-black background, one accent colour, floating UI cards."
+  },
+  {
+    "id": "ex02",
+    "group": "Dark UI + big numbers",
+    "url": "https://example.com/PLACEHOLDER-2",
+    "account": "@placeholder_two",
+    "views": "450K",
+    "likes": "12,000",
+    "comments": 900,
+    "followers": "80K",
+    "first_line": "PLACEHOLDER: another hook.",
+    "visual_style": "PLACEHOLDER: split screen, motion graphics on top, talking head below."
+  },
+  {
+    "id": "ex03",
+    "group": "Face-led",
+    "url": "https://example.com/PLACEHOLDER-3",
+    "account": "@placeholder_three",
+    "views": 310000,
+    "likes": 8000,
+    "comments": 400,
+    "followers": 15000,
+    "first_line": "PLACEHOLDER: face to camera, mid-sentence.",
+    "visual_style": "PLACEHOLDER: selfie, bold captions, UI inserts."
+  }
+]
