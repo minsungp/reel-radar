@@ -2,7 +2,8 @@
 
 > Point it at viral short-form videos. Get a visual taste board and a frame-by-frame anatomy of why each one worked, so an AI agent can rebuild the structure on **your** topic.
 
-<!-- TODO(maintainer): add docs/demo.gif — a board built from your OWN videos or the placeholder videos. No third-party footage. -->
+**Example output:** [What 55 viral AI reels have in common](https://minsungp.github.io/reel-radar/), an analysis of
+55 reels (100.4M views) built with this tool. It links to each public reel and ships no third-party media.
 
 Most "why did this go viral" advice is vibes. reel-radar makes the agent actually *look*: every cut, the first
 12 frames, the spectrogram, the words with timestamps. It writes the numbers into a table you can build against.
@@ -43,7 +44,9 @@ Real use: run `prompts/find-viral.md` for your niche → save the JSON → downl
 Steal the skeleton, never the skin. Hook mechanics, pacing, scene grammar and CTA shape are structure; footage, voice,
 script, music, logos and brand belong to someone else, so never reuse them. Respect each platform's terms of service,
 download only for personal analysis, and never commit or redistribute downloaded videos (`.gitignore` blocks them).
-This repo ships no third-party media or scraped data; the example rows are fake placeholders.
+This repo ships no third-party media; the example rows are fake placeholders. The report in `docs/` uses only
+public numbers anyone can see on a reel (views, likes, comments, follower count, posting date) plus features we
+measured ourselves (length, visual-change rate, speaking pace, spoken CTA). It links to each reel instead of copying it.
 
 ## Rename
 
